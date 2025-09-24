@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>VICTOR - Estructura o Maqueta Básica de una Página Web en HTML5</title>
+  <meta name="description" content="turismo Valles">
+  <meta name="keywords" content="Cascadas, Micos, Xilitla, Tamasopo, Tirolesa">
+  <style>
+    /* Reset básico */
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    #contenedor {
+      width: 100%;
+    }
+
+    header {
+      width: 100%;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, #fc9534, #ff7b00);
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    #logo {
+      width: 20%;
+      height: 100%;
+    }
+
+    #logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    #slogan {
+      width: 80%;
+      text-align: center;
+      font-size: 22px;
+      padding: 10px;
+    }
+
+    nav {
+      clear: both;
+      background-color: #ff7b00;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Estilos de los botones */
+    nav a {
+      display: inline-block;
+      margin: 0 10px;
+      padding: 12px 20px;
+      color: white;
+      background-color: #fc9534;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: #ff7b00;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+    }
+
+    aside {
+      background-color: #fc9534;
+      width: 20%;
+      height: 120vh;
+      float: left;
+      padding: 20px;
+      color: white;
+      box-sizing: border-box;
+    }
+
+    section {
+      background-color: white;
+      width: 80%;
+      height: 120vh;
+      float: right;
+      padding: 20px;
+      box-sizing: border-box;
+      overflow-y: auto;
+    }
+
+    section h1 {
+      color: #ff7b00;
+    }
+
+    article img {
+      margin-top: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      clear: both;
+      background-color: #ff7b00;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 14px;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div id="contenedor">
+    <header>
+      <div id="logo">
+        <img src="LogoAstronauta.png" alt="Logo">
+      </div>
+      <div id="slogan">
+        <p><i>IVAN CORNEJO</i></p>
+        <p><i>“Me hice canciones, porque no supe cómo hablar contigo…”</i></p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="Biografia.html">Biografía</a>
+      <a href="Galeria.html">Galería</a>
+      <a href="Conciertos.html">Conciertos</a>
+    </nav>
+
+    <aside>
+      <h1>Inicios de Ivan Cornejo en la Música</h1>
+      <p>Iván Cornejo comenzó a componer desde temprana edad. Sus canciones iniciales las compartió a través de algunas redes sociales y plataformas digitales, como Instagram o YouTube. Fue descubierto por Manzana Records, su actual discográfica.</p>
+    </aside>
+
+    <section>
+      <article>
+        <h1>Ivan Cornejo</h1>
+        <p>Ivan Cornejo nació en Riverside, California, el 5 de junio de 2004. Aunque nació en los Estados Unidos, su herencia mexicana es una parte fundamental de su vida y, sobre todo, de su música. 
+Desde pequeño, Ivan tuvo una fuerte conexión con la música, algo que él ha buscado transformar a través de la mezcla de distintos estilos. 
+El artista incorpora elementos de otros géneros musicales en sus producciones, algunos de subdivisiones de la música regional mexicana, como el sierreño y los corridos tumbados.
+Pero otros son totalmente distintos de lo que tradicionalmente se asocia a lo mexicano, como el emo-core y su melancolía. Incluso, Ivan dijo que pretende seguir explorando con géneros como el rock y el reguetón.</p>
+        <h1>¿Cómo y cuándo empezó a hacer música?</h1>
+        <p>La historia musical de Ivan Cornejo comenzó cuando, con tan solo 7 años, decidió aprender a tocar la guitarra. Veía tutoriales en internet y trataba de imitar artistas que le gustaban a su papá, como Joan Sebastian y Los Bukis. 
+El cantante contó en una entrevista que el papá le pagaba 5 dólares por cada canción que quería que aprendiera. Así que fue una forma de motivarlo a seguir aprendiendo.
+Aunque hoy la música regional mexicana sea parte de quién es Ivan Cornejo, no siempre fue así. A él no le gustaba totalmente el género porque lo asociaba únicamente a la variedad de mariachi que escuchaba su papá.
+Pero el joven cantautor descubrió a artistas como T3R Elemento y Natanael Cano. Así se enteró de la gran diversidad que existe y empezó a inspirarse aún más. 
+No solo artistas mexicanos son fuente de inspiración para Ivan Cornejo. A él también le gusta mucho Miley Cyrus, Lana Del Rey, Post Malone y Tainy.</p>
+        <h1>De los covers a la fama</h1>
+        <p>A los 14 años, luego de una decepción amorosa, Ivan Cornejo empezó a publicar videos suyos cantando covers en TikTok e Instagram. Poco a poco, los covers se fueron haciendo más famosos, hasta el momento en que Ivan decidió escribir y mostrar sus propias canciones. 
+Las primeras canciones de Ivan, bien como muchas de las actuales, tratan de amor,  desamor y soledad. Además, buscan capturar sentimientos auténticos bastante inspirados en sus experiencias personales.
+Las letras de sus canciones, por lo tanto, representan una de las razones por las cuales el artista logró llamar la atención de su público joven. En 2021 fue cuando efectivamente Ivan sacó su primer álbum con canciones autorales.
+Eso no quiere decir que haya abandonado totalmente los covers. En su gran gira de 2023, Terapia Tour, incluyó el temazo ¡Corre!, de Jesse & Joy, por ejemplo. </p>
+        <img src="MePrometi.jpg" alt="Iván Cornejo" style="width: 450px; height: 300px; display: block; margin: auto;">
+      </article>
+    </section>
+
+    <footer>
+      <p>Derechos reservados</p>
+      <p>Contáctenos en info@IvanCornejo.com</p>
+    </footer>
+  </div>
+</body>
+</html>

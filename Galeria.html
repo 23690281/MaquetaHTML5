@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>VICTOR - Estructura o Maqueta Básica de una Página Web en HTML5</title>
+  <meta name="description" content="turismo Valles">
+  <meta name="keywords" content="Cascadas, Micos, Xilitla, Tamasopo, Tirolesa">
+  <style>
+    /* Reset básico */
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    #contenedor {
+      width: 100%;
+    }
+
+    header {
+      width: 100%;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, #fc9534, #ff7b00);
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    #logo {
+      width: 20%;
+      height: 100%;
+    }
+
+    #logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    #slogan {
+      width: 80%;
+      text-align: center;
+      font-size: 22px;
+      padding: 10px;
+    }
+
+    nav {
+      clear: both;
+      background-color: #ff7b00;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Estilos de los botones */
+    nav a {
+      display: inline-block;
+      margin: 0 10px;
+      padding: 12px 20px;
+      color: white;
+      background-color: #fc9534;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: #ff7b00;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+    }
+
+    aside {
+      background-color: #fc9534;
+      width: 20%;
+      height: 90vh;
+      float: left;
+      padding: 20px;
+      color: white;
+      box-sizing: border-box;
+    }
+
+    section {
+      background-color: white;
+      width: 80%;
+      height: 90vh;
+      float: right;
+      padding: 20px;
+      box-sizing: border-box;
+      overflow-y: auto;
+    }
+
+    section h1 {
+      color: #ff7b00;
+    }
+
+    article img {
+      margin-top: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      clear: both;
+      background-color: #ff7b00;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 14px;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div id="contenedor">
+    <header>
+      <div id="logo">
+        <img src="LogoAstronauta.png" alt="Logo">
+      </div>
+      <div id="slogan">
+        <p><i>IVAN CORNEJO</i></p>
+        <p><i>“Me hice canciones, porque no supe cómo hablar contigo…”</i></p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="Biografia.html">Biografía</a>
+      <a href="Galeria.html">Galería</a>
+      <a href="Conciertos.html">Conciertos</a>
+    </nav>
+
+    <aside>
+      <h1>Inicios de Ivan Cornejo en la Música</h1>
+      <p>Iván Cornejo comenzó a componer desde temprana edad. Sus canciones iniciales las compartió a través de algunas redes sociales y plataformas digitales, como Instagram o YouTube. Fue descubierto por Manzana Records, su actual discográfica.</p>
+    </aside>
+
+    <section>
+      <article>
+        <h1>Atencion...</h1>
+        <p>La canción <i>"Atención"</i> de Iván Cornejo expresa el anhelo y el deseo de ser notado y correspondido por alguien especial. El narrador revela su fascinación inmediata por una persona que ha visto, pero con la que no ha tenido la oportunidad de interactuar. La letra refleja intensos sentimientos hacia esta persona, capturando la angustia y la emoción de un amor naciente. En resumen, la canción trata sobre la búsqueda de atención y afecto en el contexto de un amor que comienza a florecer.</p>
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; border-radius:8px;">
+    <iframe src="https://www.youtube.com/embed/-DW2JTjh3_w" 
+            frameborder="0" 
+            allowfullscreen
+            style="position:absolute; top:0; left:0; width:100%; height:100%;">
+    </iframe>
+    </div>
+        <h1>Mirada...</h1>
+        <p>La canción <i>"Mirada"</i> de Iván Cornejo es una profunda exploración del dolor y la traición en una relación amorosa. A través de sus conmovedoras letras, transmite emociones de desamor y engaño, reflejando los sentimientos de dolor cuando la confianza se quiebra.</p>
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; border-radius:8px;">
+    <iframe src="https://www.youtube.com/embed/XdKIky0Dn6I?si=-kv5Y8a4ioQ-CyXu" 
+            frameborder="0" 
+            allowfullscreen
+            style="position:absolute; top:0; left:0; width:100%; height:100%;">
+    </iframe>
+    </div>
+        <h1>Vuelve...</h1>
+        <p>La canción <i>"Vuelve"</i> es una profunda expresión de dolor y anhelo tras una ruptura amorosa. Las letras reflejan el sufrimiento del cantante, quien se siente perdido e incompleto sin su pareja, mostrando su dependencia emocional hacia ella. La canción aborda temas de desamor y la lucha por seguir adelante después de una relación, capturando la vulnerabilidad del protagonista.</p>
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; border-radius:8px;">
+    <iframe src="https://www.youtube.com/embed/-9jqon6CpFg?si=o_cnD6Bq9VoIcjfz" 
+            frameborder="0" 
+            allowfullscreen
+            style="position:absolute; top:0; left:0; width:100%; height:100%;">
+    </iframe>
+    </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>Derechos reservados</p>
+      <p>Contáctenos en info@IvanCornejo.com</p>
+    </footer>
+  </div>
+</body>
+</html>
